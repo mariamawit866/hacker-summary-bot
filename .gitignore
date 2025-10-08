@@ -1,0 +1,8 @@
+*.pyc
+.DS_Store
+lib
+app.yaml
+setup.cfg
+.env
+scripts/*
+*.session
